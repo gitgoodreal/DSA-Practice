@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 0 | 0 | 3 |
+| 4 | 0 | 0 | 4 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,4 +16,5 @@ My solutions to LeetCode problems.
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Math, Recursion | [Python3](Easy/0326-power-of-three/solution.py) |
 | 0367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | [Python3](Easy/0367-valid-perfect-square/solution.py) |
 | 0374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | Binary Search, Interactive | [Python3](Easy/0374-guess-number-higher-or-lower/solution.py) |
+| 0401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy | Backtracking, Bit Manipulation | [Python3](Easy/0401-binary-watch/solution.py) |
 <!-- problems:end -->
