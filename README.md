@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 0 | 0 | 8 |
+| 9 | 0 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,5 +20,6 @@ My solutions to LeetCode problems.
 | 0367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search | [Python3](Easy/0367-valid-perfect-square/solution.py) |
 | 0374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | Binary Search, Interactive | [Python3](Easy/0374-guess-number-higher-or-lower/solution.py) |
 | 0401 | [Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy | Backtracking, Bit Manipulation | [Python3](Easy/0401-binary-watch/solution.py) |
+| 0441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | Math, Binary Search | [Python3](Easy/0441-arranging-coins/solution.py) |
 | 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python3](Easy/0520-detect-capital/solution.py) |
 <!-- problems:end -->
